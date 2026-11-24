@@ -1,5 +1,7 @@
 # Kappa distributions and Maxwellian.
 
+import sys
+sys.path.append('..')
 import numpy as np
 import matplotlib.pyplot as plt
 from common import f_kappa

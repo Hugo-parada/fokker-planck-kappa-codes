@@ -1,5 +1,7 @@
 # RC coefficients as functions of time.
 
+import sys
+sys.path.append('..')
 import numpy as np
 import matplotlib.pyplot as plt
 from numpy import linalg as LA

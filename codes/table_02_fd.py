@@ -1,5 +1,7 @@
 # FD errors and computation time, manufactured solution.
 
+import sys
+sys.path.append('..')
 import numpy as np
 from scipy.linalg import lu_factor, lu_solve
 from time import perf_counter, process_time

@@ -1,5 +1,7 @@
 # RC reconstruction of the initial data.
 
+import sys
+sys.path.append('..')
 import numpy as np
 import matplotlib.pyplot as plt
 from common import f_kappa

@@ -1,5 +1,7 @@
 # FD evolution and mass.
 
+import sys
+sys.path.append('..')
 import numpy as np
 import matplotlib.pyplot as plt
 from scipy.linalg import lu_factor, lu_solve

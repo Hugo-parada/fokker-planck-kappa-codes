@@ -1,5 +1,7 @@
 # GS coefficients as functions of time.
 
+import sys
+sys.path.append('..')
 import numpy as np
 import matplotlib.pyplot as plt
 from common import f_kappa_regularized

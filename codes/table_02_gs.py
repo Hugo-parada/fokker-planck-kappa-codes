@@ -1,5 +1,7 @@
 # GS errors and computation time, manufactured solution.
 
+import sys
+sys.path.append('..')
 import numpy as np
 from time import perf_counter, process_time
 from common import cbar, f_exact, source

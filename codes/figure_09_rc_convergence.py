@@ -4,6 +4,8 @@
 ## t=0.2, 2, 10
 ## kappa=3 RC
 
+import sys
+sys.path.append('..')
 import numpy as np
 import matplotlib.pyplot as plt
 from scipy import stats

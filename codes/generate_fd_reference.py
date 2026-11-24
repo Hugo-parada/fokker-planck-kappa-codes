@@ -1,5 +1,7 @@
 # FD Crank-Nicolson reference solutions.
 
+import sys
+sys.path.append('..')
 import pickle
 import numpy as np
 from scipy.sparse import diags, eye

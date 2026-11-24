@@ -1,5 +1,7 @@
 # RC decay towards equilibrium.
 
+import sys
+sys.path.append('..')
 import numpy as np
 import matplotlib.pyplot as plt
 from scipy.optimize import curve_fit

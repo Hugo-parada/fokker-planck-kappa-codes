@@ -1,5 +1,7 @@
 # RC, GS and FD solution profiles, kappa=3 and kappa=31.
 
+import sys
+sys.path.append('..')
 import pickle
 import numpy as np
 import matplotlib.pyplot as plt
