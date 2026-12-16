@@ -11,7 +11,7 @@ from rc_common import calcul_coef, TB_matrix, recover_fun_RC
 # Parameters
 kappa = 3
 Nlist = [8, 10, 12, 16, 20, 24]
-u = 1
+u = 2
 sigma = 0.5
 
 Nv = 512
