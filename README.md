@@ -7,4 +7,4 @@ Python codes of the paper *Spectral scheme for an energetic Fokker-Planck equati
 
 Requirements: numpy, scipy, matplotlib, mpmath.
 
-These codes were cleaned with Claude Opus 5.5 from the version used for the published article, so there may be small differences.
+These codes were cleaned from the version used for the published article, so there may be small differences.
